@@ -1,0 +1,9 @@
+[project]
+name = "project-manager"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "hab>=0.51.0",
+]

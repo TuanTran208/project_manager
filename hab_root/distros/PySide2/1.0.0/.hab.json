@@ -1,0 +1,9 @@
+{
+    "name": "PySide2",
+    "version": "1.0.0",
+    "environment": {
+        "append": {
+            "PYTHONPATH": "{relative_root}"
+        }
+    }
+}

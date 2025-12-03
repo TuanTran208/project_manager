@@ -1,0 +1,9 @@
+{
+    "name": "Prism",
+    "version": "1.0.0",
+    "environment": {
+        "set": {
+            "PRISM_ROOT": "{relative_root}"
+        }
+    }
+}

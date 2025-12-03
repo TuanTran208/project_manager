@@ -1,0 +1,8 @@
+{
+    "name": "Shot010",
+    "context": ["project_a"],
+    "inherits": true,
+    "distros": [
+        "maya2020==2020.0"
+    ]
+}

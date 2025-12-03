@@ -1,0 +1,11 @@
+{
+    "name": "ELM",
+    "context": [],
+    "inherits": false,
+    "distros": [
+        "maya==2023",
+        "Prism",
+        "PySide2",
+        "openimageio==3.9"
+    ]
+}

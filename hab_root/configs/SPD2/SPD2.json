@@ -1,0 +1,11 @@
+{
+    "name": "SPD2",
+    "context": [],
+    "inherits": false,
+    "distros": [
+        "maya==2025",
+        "Prism",
+        "PySide6",
+        "openimageio==3.11"
+    ]
+}

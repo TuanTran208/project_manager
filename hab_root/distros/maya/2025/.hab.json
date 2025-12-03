@@ -1,0 +1,9 @@
+{
+    "name": "maya",
+    "version": "2025",
+    "environment": {
+        "set": {
+            "CHAR_TEXTURES_PATH": "{USERNAME}"
+        }
+    }
+}

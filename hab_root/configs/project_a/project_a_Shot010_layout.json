@@ -1,0 +1,8 @@
+{
+    "name": "Layout",
+    "context": ["project_a", "Shot010"],
+    "inherits": true,
+    "distros": [
+        "maya2020"
+    ]
+}

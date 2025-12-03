@@ -1,0 +1,9 @@
+{
+    "name": "openimageio",
+    "version": "3.9",
+    "environment": {
+        "append": {
+            "PYTHONPATH": "{relative_root}"
+        }
+    }
+}

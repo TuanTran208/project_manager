@@ -1,0 +1,9 @@
+{
+    "name": "maya",
+    "version": "2023",
+    "environment": {
+        "set": {
+            "MAYA_VERSION": "2023"
+        }
+    }
+}
