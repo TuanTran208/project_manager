@@ -1,0 +1,19 @@
+{
+    "name": "Layout",
+    "context": [
+        "SPD2",
+        "Seq01",
+        "Shot010"
+    ],
+    "inherits": true,
+    "variables": {
+        "project": "SPD2",
+        "seq": "Seq01",
+        "shot": "Shot010",
+        "step": "Layout",
+        "category": "Previz",
+        "version": "v001",
+        "filename_p4": "shot.ma",
+        "filename_local": "shot_{version}.ma"
+    }
+}

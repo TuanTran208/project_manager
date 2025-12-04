@@ -7,5 +7,10 @@
         "Prism",
         "PySide6",
         "openimageio==3.11"
-    ]
+    ],
+    "environment": {
+        "set": {
+            "HAB_PROJECT": "SPD2"
+        }
+    }
 }

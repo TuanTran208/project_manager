@@ -1,7 +1,7 @@
 {
   "append": {
     "config_paths": [
-      "{relative_root}/configs/*"
+      "{relative_root}/configs/**"
     ],
     "distro_paths": [
       "{relative_root}/distros/*"

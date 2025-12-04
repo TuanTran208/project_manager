@@ -1,8 +1,23 @@
 {
     "name": "Layout",
-    "context": ["project_a", "Shot010"],
+    "context": [
+        "project_a",
+        "Shot010"
+    ],
     "inherits": true,
-    "distros": [
-        "maya2020"
-    ]
+    "variables": {
+        "project": "project_a",
+        "shot": "Shot010",
+        "step": "Layout",
+        "category": "Previz",
+        "version": "v001",
+        "filename_p4": "shot.ma",
+        "filename_local": "shot_{version}.ma"
+    },
+    "environment": {
+        "set": {
+            "SHOT_PATH_P4": "//depot/projects/{project}/{shot}/{step}/{category}/{filename_p4}",
+            "SHOT_PATH_LOCAL": "D:/Work/{project}/{shot}/{step}/{category}/shot_{version}.ma"
+        }
+    }
 }

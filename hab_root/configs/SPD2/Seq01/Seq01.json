@@ -1,0 +1,14 @@
+{
+    "name": "Seq01",
+    "context": [
+        "SPD2"
+    ],
+    "inherits": true,
+    "environment": {
+        "set": {
+            "SHOT_PATH_P4": "//depot/projects/{project}/{seq}/{shot}/{step}/{category}/{filename_p4}",
+            "SHOT_PATH_SERVER": "\\\\server\\projects\\{project}\\{seq}\\{shot}\\{step}\\{category}\\{filename_local}",
+            "SHOT_PATH_LOCAL": "D:/Work/{project}/{seq}/{shot}/{step}/{category}/{filename_local}"
+        }
+    }
+}

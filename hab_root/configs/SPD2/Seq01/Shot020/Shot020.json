@@ -1,0 +1,13 @@
+{
+    "name": "Shot020",
+    "context": [
+        "SPD2",
+        "Seq01"
+    ],
+    "inherits": true,
+    "variables": {
+        "project": "SPD2",
+        "seq": "Seq01",
+        "shot": "Shot020"
+    }
+}
